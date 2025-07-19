@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>HTML 5 boiler plate</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<a href="{{url_for ('index')}}">Index</a>
+<div calss="table-container">
+<h2>Submitted Registration Details</h2>
+<table >
+
+  <tr>
+            <th>Student name</th>
+            <th>Date Of Birth</th>
+            <th>Course Enrolled</th>
+             <th>Uploaded Image</th>
+
+
+  </tr>
+
+        <tr>
+            <td>{{ student_name }}</td>
+            <td>{{date_of_birth }}</td>
+            <td>{{ course_enrolled }}</td>
+            <td>
+                {% if file %}
+                <img src="{{url_for('static',filename='image/'+file.filename)}}" alt="upload image" width="150">
+                {% else%}
+                No image uploaded
+                {% endif %}
+
+            </td>
+
+
+
+        </tr>
+
+
+ </table>
+    </div>
+ <script src="index.js"></script>
+</body>
+</html>

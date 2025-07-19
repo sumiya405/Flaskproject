@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>HTML 5 boiler plate</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<a href="{{url_for('home')}}">Home</a>
+
+    <div calss="form-container">
+    <h2> Student Registration Form</h2>
+
+    <form action="{{ url_for ('register') }}" method="POST" enctype="multipart/form-data">
+
+
+        <label for="student_name">Student Name:</label>
+        <input type="text" id="student_name" name="student_name"><br><br>
+
+        <label for="date_of_birth">Date Of Birth:</label>
+        <input type="date" id="date_of_birth" name="date_of_birth"><br><br>
+
+        <label for="course_enrolled">Course Enrolled :</label>
+        <input type="text" id="course_enrolled" name="course_enrolled"><br><br>
+
+        <label for="images">Image:</label>
+        <input type="file" id="images" name="images"><br><br>
+
+
+        <button type="submit">Register</button>
+    </form>
+  </div>
+
+
+   </script>
+</body>
+</html>
